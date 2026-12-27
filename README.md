@@ -97,3 +97,9 @@ uv run record.py
 ```powershell
 uv run record.py --portrait
 ```
+
+## The BAS logo
+
+The logo in `assets/bas_logo_white.png`, which also appears at the end of both
+videos, belongs to the Bangalore Astronomical Society. The public domain
+statement in the Stellarium script does not cover it.
