@@ -9,6 +9,11 @@ It is a mutual **eclipse** (the shadow of one moon falls on another), not an
 occultation (one moon passes in front of another). From Earth, Io and Ganymede
 stay about 42 arcseconds apart.
 
+![Four moments of the eclipse, at 23:22, 23:28, 23:31 and 23:40 IST. The dot of Io beside Ganymede disappears at 23:31 and is back at 23:40. Close-ups below show the shadow crossing Io.](assets/preview.png)
+
+*Top: Jupiter and its four moons as in a small telescope. Bottom: Io, highly
+magnified, at the same times. The pictures come from the video.*
+
 ## Timings
 
 | Time (IST) | What happens |
@@ -98,8 +103,12 @@ uv run record.py
 uv run record.py --portrait
 ```
 
-## The BAS logo
+## License
 
-The logo in `assets/bas_logo_white.png`, which also appears at the end of both
-videos, belongs to the Bangalore Astronomical Society. The public domain
-statement in the Stellarium script does not cover it.
+- **Python files** (`compute.py`, `record.py`, `end_card.py`): MIT License, see
+  [LICENSE](LICENSE).
+- **Stellarium script** (`io-eclipse-2026-12-24.ssc`): public domain.
+- **BAS logo** (`assets/bas_logo_white.png`, also at the end of both videos):
+  belongs to the Bangalore Astronomical Society. Neither statement above covers
+  it.
+- **Videos and preview picture:** the MIT License does not cover them.

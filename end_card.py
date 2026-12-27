@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Add the BAS logo as the last shot of a video: 3 seconds, white on black.
 
 Usage: uv run end_card.py INPUT.mp4 OUTPUT.mp4

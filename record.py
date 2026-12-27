@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+
 # /// script
 # requires-python = ">=3.10"
 # ///
